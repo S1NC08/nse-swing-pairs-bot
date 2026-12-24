@@ -16,7 +16,6 @@ import json
 import math
 import os
 import tempfile
-import threading
 import time
 from typing import Any, Dict, List, Optional, Tuple
 import urllib.request
@@ -112,6 +111,7 @@ def init_yf_cache() -> None:
 def send_discord(webhook_url: str, title: str, fields: List[Dict[str, Any]], color: int = 0x3498DB) -> None:
     url = webhook_url.strip()
     if not url:
+        log("Discord skipped: DISCORD_WEBHOOK_URL is empty.")
         return
     payload = {"embeds": [{"title": title, "color": color, "fields": fields}]}
     data = json.dumps(payload).encode("utf-8")
@@ -121,15 +121,13 @@ def send_discord(webhook_url: str, title: str, fields: List[Dict[str, Any]], col
         headers={"Content-Type": "application/json", "User-Agent": "SwingPairsBot/1.0"},
         method="POST",
     )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            resp.read()
+            log(f"Discord sent (HTTP {resp.status}).")
+    except Exception as exc:
+        log(f"Discord warning: {exc}")
 
-    def _post() -> None:
-        try:
-            with urllib.request.urlopen(req, timeout=8) as resp:
-                resp.read()
-        except Exception as exc:
-            log(f"Discord warning: {exc}")
-
-    threading.Thread(target=_post, daemon=True).start()
 
 
 def default_state() -> Dict[str, Any]:
