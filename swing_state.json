@@ -1,0 +1,28 @@
+{
+  "last_run_date": "2026-12-24",
+  "rsi2": {
+    "cash": 100000.0,
+    "positions": {},
+    "pending_entries": [
+      "INDHOTEL"
+    ],
+    "pending_exits": {},
+    "realized_pnl": 0.0,
+    "trades": 0,
+    "wins": 0
+  },
+  "pairs": {
+    "cash": 300000.0,
+    "positions": {},
+    "pending_entries": [
+      {
+        "pair": "TCS/INFY",
+        "direction": -1
+      }
+    ],
+    "pending_exits": {},
+    "realized_pnl": 0.0,
+    "trades": 0,
+    "wins": 0
+  }
+}
