@@ -1,25 +1,39 @@
 {
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-28",
   "rsi2": {
-    "cash": 100000.0,
-    "positions": {},
-    "pending_entries": [
-      "INDHOTEL"
-    ],
-    "pending_exits": {},
+    "cash": 75436.96260468749,
+    "positions": {
+      "INDHOTEL": {
+        "entry_date": "2026-12-28",
+        "entry_px": 875.8499755859375,
+        "qty": 28,
+        "stop_px": 801.8463963099889,
+        "days_held": 1
+      }
+    },
+    "pending_entries": [],
+    "pending_exits": {
+      "INDHOTEL": "EMA5_TARGET"
+    },
     "realized_pnl": 0.0,
     "trades": 0,
     "wins": 0
   },
   "pairs": {
     "cash": 300000.0,
-    "positions": {},
-    "pending_entries": [
-      {
-        "pair": "TCS/INFY",
-        "direction": -1
+    "positions": {
+      "TCS/INFY": {
+        "entry_date": "2026-12-28",
+        "direction": -1,
+        "entry_a": 2472.0,
+        "entry_b": 1090.0,
+        "qty_a": 40,
+        "qty_b": 105,
+        "beta": 1.1536341870678046,
+        "days_held": 1
       }
-    ],
+    },
+    "pending_entries": [],
     "pending_exits": {},
     "realized_pnl": 0.0,
     "trades": 0,
