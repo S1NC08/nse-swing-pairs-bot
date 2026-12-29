@@ -1,0 +1,2 @@
+date,book,symbol,side,entry_date,entry_px,exit_px,days_held,gross_pnl,cost,net_pnl,reason
+2026-12-29,SWING_RSI2,INDHOTEL,LONG,2026-12-28,875.85,898.5,2,634.2,79.49,554.71,EMA5_TARGET
