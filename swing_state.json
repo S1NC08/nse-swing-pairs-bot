@@ -1,10 +1,18 @@
 {
-  "last_run_date": "2026-12-29",
+  "last_run_date": "2026-12-30",
   "rsi2": {
-    "cash": 100515.47172578124,
-    "positions": {},
+    "cash": 75398.4475609375,
+    "positions": {
+      "TATACONSUM": {
+        "entry_date": "2026-12-30",
+        "entry_px": 1090.300048828125,
+        "qty": 23,
+        "stop_px": 1002.4000592912946,
+        "days_held": 1
+      }
+    },
     "pending_entries": [
-      "TATACONSUM"
+      "CHOLAFIN"
     ],
     "pending_exits": {},
     "realized_pnl": 554.71,
@@ -22,10 +30,15 @@
         "qty_a": 40,
         "qty_b": 105,
         "beta": 1.1536341870678046,
-        "days_held": 2
+        "days_held": 3
       }
     },
-    "pending_entries": [],
+    "pending_entries": [
+      {
+        "pair": "BAJFINANCE/BAJAJFINSV",
+        "direction": -1
+      }
+    ],
     "pending_exits": {},
     "realized_pnl": 0.0,
     "trades": 0,
