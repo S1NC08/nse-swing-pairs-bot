@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-31",
+  "last_run_date": "2027-01-01",
   "rsi2": {
     "cash": 51574.38996093749,
     "positions": {
@@ -8,18 +8,20 @@
         "entry_px": 1090.300048828125,
         "qty": 23,
         "stop_px": 1002.4000592912946,
-        "days_held": 2
+        "days_held": 3
       },
       "CHOLAFIN": {
         "entry_date": "2026-12-31",
         "entry_px": 1699.0,
         "qty": 14,
         "stop_px": 1579.0427943638392,
-        "days_held": 1
+        "days_held": 2
       }
     },
     "pending_entries": [],
-    "pending_exits": {},
+    "pending_exits": {
+      "CHOLAFIN": "EMA5_TARGET"
+    },
     "realized_pnl": 554.71,
     "trades": 1,
     "wins": 1
@@ -35,7 +37,7 @@
         "qty_a": 40,
         "qty_b": 105,
         "beta": 1.1536341870678046,
-        "days_held": 4
+        "days_held": 5
       },
       "BAJFINANCE/BAJAJFINSV": {
         "entry_date": "2026-12-31",
@@ -45,7 +47,7 @@
         "qty_a": 91,
         "qty_b": 84,
         "beta": 1.5319983407484037,
-        "days_held": 1
+        "days_held": 2
       }
     },
     "pending_entries": [],
